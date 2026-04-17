@@ -1,0 +1,24 @@
+<resources>
+    <style name="Base.Theme.SmartReceipt" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_black</item>
+        <item name="colorPrimaryContainer">@color/color_surface_strong</item>
+        <item name="colorOnPrimaryContainer">@color/color_text_primary</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorOnSecondary">@color/color_black</item>
+        <item name="colorSecondaryContainer">@color/color_surface_alt</item>
+        <item name="colorOnSecondaryContainer">@color/color_text_primary</item>
+        <item name="colorTertiary">@color/color_tertiary</item>
+        <item name="colorOnTertiary">@color/color_black</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_text_primary</item>
+        <item name="colorSurfaceVariant">@color/color_surface_alt</item>
+        <item name="colorOnSurfaceVariant">@color/color_text_secondary</item>
+        <item name="colorOutline">@color/color_outline</item>
+        <item name="android:statusBarColor">@color/color_background</item>
+        <item name="android:navigationBarColor">@color/color_surface</item>
+        <item name="android:windowBackground">@drawable/bg_screen_warm</item>
+        <item name="fontFamily">sans-serif-medium</item>
+    </style>
+</resources>
